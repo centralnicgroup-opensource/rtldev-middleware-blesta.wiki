@@ -1,0 +1,1 @@
+Have an eye on [this](https://github.com/hexonet/blesta-ispapi-registrar/releases) page or the auto-generated [changelog](https://github.com/hexonet/blesta-ispapi-registrar/blob/master/HISTORY.md).

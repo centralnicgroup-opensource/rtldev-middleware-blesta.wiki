@@ -2,7 +2,11 @@ Please read our [Contributing guide lines](https://github.com/hexonet/blesta-isp
 
 ## Requirements
 
-TODO
+    * Installed PHP on OS-side.
+    *Installed composer.
+    *Run composer install to load all required development dependencies
+
+For the latest Blesta minimum system requirements, please refer to https://docs.blesta.com/display/user/Requirements
 
 We suggest to use [Visual Studio Code](https://code.visualstudio.com/) with installed plugins for PHP Development described [here](https://code.visualstudio.com/docs/languages/php). But if you prefer any other IDE / Editor, it is fine.
 

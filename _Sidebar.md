@@ -6,7 +6,7 @@
 * [Release Notes](https://github.com/hexonet/blesta-ispapi-registrar/wiki/Release-Notes)
 
 ### Contact Us
-* [Slack] - TODO - link missing
+* [Slack](https://hexonet-sdk.slack.com/messages/CERQ7PJR0)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/blesta-ispapi-registrar)
 * [Listed Developers](https://github.com/hexonet/blesta-ispapi-registrar/blob/master/README.md#authors)
 * [Support Team](https://hexonet.support)

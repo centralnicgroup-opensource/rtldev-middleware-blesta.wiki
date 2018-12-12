@@ -4,7 +4,7 @@ Please read our [Contributing guide lines](https://github.com/hexonet/blesta-isp
 
 * Installed PHP on OS-side.
 * Installed composer.
-* Run composer install to load all required development dependencies
+* Run `composer install` to load all required development dependencies
 
 For the latest Blesta minimum system requirements, please refer to https://docs.blesta.com/display/user/Requirements
 

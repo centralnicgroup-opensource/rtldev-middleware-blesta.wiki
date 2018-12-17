@@ -14,7 +14,9 @@ https://docs.blesta.com/display/user/Installing+Blesta
 ### Reseller Credentials
 In the Blesta Admin area, go to
 `Settings > Modules > Available`
+
 Install the new registrar ”ISPAPI vx.y.z”, and enter your HEXONET credentials. You can create your account here: https://www.hexonet.net/sign-up
+
 If you want to use the “TestMode”, you have to create your OT&E account here: https://www.hexonet.net/signup-ote
 
 To enter your credentials, go to

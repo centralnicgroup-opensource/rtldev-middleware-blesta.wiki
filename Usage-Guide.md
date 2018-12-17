@@ -27,3 +27,4 @@ You can add multiple accounts there. Check ‘Sandbox’ if it represents your O
 
 ![credentials](https://gitlab.hexonet.net/front-end-team/fhome/blob/master/resources/files/blesta/registrar/reseller_credentials.png)
 
+https://gitlab.hexonet.net/front-end-team/fhome/blob/master/resources/files/blesta/registrar/reseller_credentials.png

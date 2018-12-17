@@ -20,7 +20,9 @@ Install the new registrar ”ISPAPI vx.y.z”, and enter your HEXONET credential
 If you want to use the “TestMode”, you have to create your OT&E account here: https://www.hexonet.net/signup-ote
 
 To enter your credentials, go to
+
 `Settings > Modules > Installed > Ispapi module → Manage > Add Account`
+
 You can add multiple accounts there. Check ‘Sandbox’ if it represents your OT&E account.
 
 ![credentials](https://gitlab.hexonet.net/front-end-team/fhome/blob/master/resources/files/blesta/registrar/reseller_credentials.png)

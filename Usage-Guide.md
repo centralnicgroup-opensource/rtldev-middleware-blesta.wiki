@@ -25,5 +25,7 @@ To enter your credentials, go to
 
 You can add multiple accounts there. Check ‘Sandbox’ if it represents your OT&E account.
 
+![test](https://gitlab.hexonet.net/front-end-team/fhome/blob/master/resources/files/whmcs/registrar/ca_registrant_whois_privacy.png)
+
 ![credentials](https://gitlab.hexonet.net/front-end-team/fhome/blob/master/resources/files/blesta/registrar/reseller_credentials.png)
 

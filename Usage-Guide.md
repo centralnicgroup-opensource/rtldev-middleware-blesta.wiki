@@ -28,68 +28,83 @@ You can add multiple accounts there. Check ‘Sandbox’ if it represents your O
 ![credentials](https://www.hexonet.net/files/blesta/registrar/reseller_credentials.png)
 
 
+
 > **Make sure that the account you are using is set to renewal mode AUTOEXPIRE in your Control Panel, otherwise, domains might be renewed without being paid for by the customer**
+
 
 
 ## How to sell domains using Blesta and HEXONET
 
-This link provides general information on how you can sell domains using Blesta and a registrar module: https://docs.blesta.com/display/user/Selling+Domains
+This [link](https://docs.blesta.com/display/user/Selling+Domains) provides general information on how you can sell domains using Blesta and a registrar module.
+
 In the following, you will find example configuration settings for our ISPAPI registrar module in Blesta.
 
-### Create package group
+### Create a package group
 
 `Packages > Package Groups > + > Create Group`
+
 Example:
-<image>
+
+image
 
 ### Create package
 
 Create a package for each TLD.
+
 `Packages > Browse Packages > + >`
 
 A package contains the TLD, its pricing, the assigned registrar module, a default nameserver configuration etc.
 
 **Basic section of a package**
 
-<image>
+image
 
 **Module options**
 
-<image>
+image
 
 **Pricing**
 
-<image>
+image
 
-You will find your pricing for TLDs in the HEXONET control panel under your account. Click there on your account name at the top right corner `> Billing > Prices & Costs > Domains`
+You will find your pricing for TLDs in the HEXONET control panel under your account. Click on your account name at the top right corner `> Billing > Prices & Costs > Domains`
+
 Note: Please notice that the default registration and renewal period is set to one year (1Y) at HEXONET.
-Group Membership
+
+**Group Membership**
+
 If you wish to group your package under the created package group, select ‘Select from Available Groups” and move the group from the right to left multi-select box.
 
-<image>
+image
 
 ## Create order form
 `Packages > Order Forms > + > Add Form`
+
 **Basic**
 
-<image>
+image
 
 Set ‘Type’ to ‘Domain and Other’ for selling domains in the order form.
 
 **Template**
-Select a template of your choice. Template selection and configuration of other available options are described here in more details: https://docs.blesta.com/display/user/Selling+Domains in the section ‘Create an order form > Basic’.
 
-<image>
+Select a template of your choice. Template selection and configuration of other available options are described [here](https://docs.blesta.com/display/user/Selling+Domains) in more details in the section ‘Create an order form > Basic’.
+
+image
 
 **Domain Package Group**
 
 <image>
 
-In the ‘Domain Package Group‘ section, select your package group under ‘Domain Package Group’. ‘Package Group’ section is only required when you want to sell hosting as well as domains. In our example, we are only focusing on selling domains, so that we do not assign a group there.
-Currencies and Gateways
-See the Blesta documentation https://docs.blesta.com/display/user/Selling+Domains.
+In the ‘Domain Package Group‘ section, select your package group under ‘Domain Package Group’. 
+‘Package Group’ section is only required when you want to sell hosting as well as domains. 
+In our example, we are only focusing on selling domains, so that we do not assign a group there.
 
-<image>
+**Currencies and Gateways**
+
+See the [Blesta documentation](https://docs.blesta.com/display/user/Selling+Domains).
+
+image
 
 ## Search example
 
@@ -97,7 +112,7 @@ See the Blesta documentation https://docs.blesta.com/display/user/Selling+Domain
 
 Type your term, check TLDs from the selection and click on ‘Check Availability’. To transfer a domain click on ‘Transfer’ button.
 
-<image>
+image
 
 ## Add/Transfer Domain on Admin area 
 
@@ -107,13 +122,13 @@ In the admin area, go to
 
 Enter the Term, Status as Active, Domain Name and Nameservers. Click on Continue. On the next page, click on ‘Add Service’ to register the domain name.
 
-<image>
+image
 
 To transfer a domain, click on the ‘Transfer’ radio button. It allows you to enter the EPP code for the domain name.
 
-<image>
+image
 
-<image>
+image
 
 ## Manage Domain Names
 
@@ -123,13 +138,13 @@ To transfer a domain, click on the ‘Transfer’ radio button. It allows you to
 
 Domain information at HEXONET includes status and expiry date of a domain at HEXONET. You can find it under ‘Basic Options’ page of a domain name.
 
-<image>
+image
 
 **Renew  a Domain**
 
 To manually renew a domain from Blesta, select time period from the drop down list and click on ‘Save’ in the ‘Basic Options’ page of a domain name.
 
-<image>
+image
 
 **The contact information of a domain**
 
@@ -137,7 +152,7 @@ To manually renew a domain from Blesta, select time period from the drop down li
 
 The contact information of a registered domain name can be found in the ‘Whois’ tab. The ISPAPI registrar module allows you to modify the contact information and save the changes. These changes automatically sync to the HEXONET system.
 
-<image>
+image
 
 
 **Name Servers of a domain**
@@ -146,7 +161,7 @@ The contact information of a registered domain name can be found in the ‘Whois
 
 Name servers of a registered domain name can be found in the ‘Name Servers’ tab. The ISPAPI registrar module allows you to modify this information and save the changes. These changes automatically sync to the HEXONET system.
 
-<image>
+image
 
 **Settings of a domain**
 
@@ -154,7 +169,7 @@ Settings of a domain include – Registrar Lock, EPP code, Whois Privacy setting
 Whois privacy setting will only be displayed if the TLD supports that setting. These settings of a registered domain can be found in the ‘Settings’ tab.
 The ISPAPI registrar module allows you to modify this information and save the changes. These changes automatically sync to the HEXONET system.
 
-<image>
+image
 
 ## Additional domain fields
 

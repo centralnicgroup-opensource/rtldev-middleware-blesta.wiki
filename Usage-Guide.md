@@ -2,8 +2,8 @@
 Copy all files from the install/ subdirectory to your Blesta directory, while keeping the folder structure intact. 
 
 E.g.
-`install/components/modules/ispapi/ispapi.php`
 
+`install/components/modules/ispapi/ispapi.php`
 `=> Your_Blesta_Directory/components/modules/ispapi/ispapi.php`
 
 ## Set up a Cron Job

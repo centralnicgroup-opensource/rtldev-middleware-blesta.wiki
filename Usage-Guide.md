@@ -131,4 +131,41 @@ To manually renew a domain from Blesta, select time period from the drop down li
 
 <image>
 
+**The contact information of a domain**
+
+`Clients > select your client >  Manage >   Whois`
+
+The contact information of a registered domain name can be found in the ‘Whois’ tab. The ISPAPI registrar module allows you to modify the contact information and save the changes. These changes automatically sync to the HEXONET system.
+
+<image>
+
+
+**Name Servers of a domain**
+
+`Clients > select your client >  Manage >   Name Servers` 
+
+Name servers of a registered domain name can be found in the ‘Name Servers’ tab. The ISPAPI registrar module allows you to modify this information and save the changes. These changes automatically sync to the HEXONET system.
+
+<image>
+
+**Settings of a domain**
+
+Settings of a domain include – Registrar Lock, EPP code, Whois Privacy settings.
+Whois privacy setting will only be displayed if the TLD supports that setting. These settings of a registered domain can be found in the ‘Settings’ tab.
+The ISPAPI registrar module allows you to modify this information and save the changes. These changes automatically sync to the HEXONET system.
+
+<image>
+
+## Additional domain fields
+
+The registration of some extensions requires additional domain fields. (e.g. Legal Type for a .CA domain etc.) in special cases.
+Additional fields are already included in the module. When you enter a domain to register, the additional fields will be automatically displayed.
+
+## Support
+
+If you cannot find what you need here, please visit our online wiki or contact our support and we will be happy to assist you.
+- Wiki: wiki.hexonet.net
+- Technical Support: https://hexonet.support or help@hexonet.support
+
+
 

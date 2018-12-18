@@ -15,7 +15,7 @@ More information on how to set up the cron job, can be found here [(section 4)](
 In the Blesta Admin area, go to
 `Settings > Modules > Available`
 
-Install the new registrar ”ISPAPI vx.y.z”, and enter your HEXONET credentials. You can create your account [here](https://www.hexonet.net/sign-up)
+Install the new registrar ”**ISPAPI vx.y.z**”, and enter your HEXONET credentials. You can create your account [here](https://www.hexonet.net/sign-up)
 
 If you want to use the “TestMode”, you have to create your OT&E account [here](https://www.hexonet.net/signup-ote)
 
@@ -45,7 +45,7 @@ In the following, you will find example configuration settings for our ISPAPI re
 
 Example:
 
-image
+![CreatePackageGroup](https://www.hexonet.net/files/blesta/registrar/package_group.png)
 
 ### Create package
 
@@ -57,15 +57,15 @@ A package contains the TLD, its pricing, the assigned registrar module, a defaul
 
 **Basic section of a package**
 
-image
+![BasicSection](https://www.hexonet.net/files/blesta/registrar/package_basic_section.png)
 
 **Module options**
 
-image
+![BasicModuleOptions](https://www.hexonet.net/files/blesta/registrar/package_module_options.png)
 
 **Pricing**
 
-image
+![PackagePricing](https://www.hexonet.net/files/blesta/registrar/package_pricing.png)
 
 You will find your pricing for TLDs in the HEXONET control panel under your account. Click on your account name at the top right corner `> Billing > Prices & Costs > Domains`
 

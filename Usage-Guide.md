@@ -26,3 +26,5 @@ To enter your credentials, go to
 You can add multiple accounts there. Check ‘Sandbox’ if it represents your OT&E account.
 
 ![credentials](https://www.hexonet.net/files/blesta/registrar/reseller_credentials.png)
+
+`Make sure that the account you are using is set to renewal mode AUTOEXPIRE in your Control Panel, otherwise domains might be renewed without being paid for by the customer`

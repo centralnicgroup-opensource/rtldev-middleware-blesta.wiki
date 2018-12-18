@@ -75,14 +75,14 @@ Note: Please notice that the default registration and renewal period is set to o
 
 If you wish to group your package under the created package group, select ‘Select from Available Groups” and move the group from the right to left multi-select box.
 
-image
+![PackageGroupMembership](https://www.hexonet.net/files/blesta/registrar/pckage_group_memebership.png)
 
 ## Create order form
 `Packages > Order Forms > + > Add Form`
 
 **Basic**
 
-image
+![OrderFormBasic](https://www.hexonet.net/files/blesta/registrar/order_form_basic.png)
 
 Set ‘Type’ to ‘Domain and Other’ for selling domains in the order form.
 
@@ -90,11 +90,11 @@ Set ‘Type’ to ‘Domain and Other’ for selling domains in the order form.
 
 Select a template of your choice. Template selection and configuration of other available options are described [here](https://docs.blesta.com/display/user/Selling+Domains) in more details in the section ‘Create an order form > Basic’.
 
-image
+![OrderFormTemplate](https://www.hexonet.net/files/blesta/registrar/order_form_template.png)
 
 **Domain Package Group**
 
-<image>
+![DomainPackageGroup](https://www.hexonet.net/files/blesta/registrar/order_form_domain_package_group.png)
 
 In the ‘Domain Package Group‘ section, select your package group under ‘Domain Package Group’. 
 ‘Package Group’ section is only required when you want to sell hosting as well as domains. 
@@ -104,7 +104,7 @@ In our example, we are only focusing on selling domains, so that we do not assig
 
 See the [Blesta documentation](https://docs.blesta.com/display/user/Selling+Domains).
 
-image
+![OrderFormCurrenciesGateways](https://www.hexonet.net/files/blesta/registrar/order_form_currencies_gateways.png)
 
 ## Search example
 
@@ -112,7 +112,8 @@ image
 
 Type your term, check TLDs from the selection and click on ‘Check Availability’. To transfer a domain click on ‘Transfer’ button.
 
-image
+![SearchExample](https://www.hexonet.net/files/blesta/registrar/search_example.png)
+
 
 ## Add/Transfer Domain on Admin area 
 
@@ -122,13 +123,13 @@ In the admin area, go to
 
 Enter the Term, Status as Active, Domain Name and Nameservers. Click on Continue. On the next page, click on ‘Add Service’ to register the domain name.
 
-image
+![AdminAreaAddDomain](https://www.hexonet.net/files/blesta/registrar/add_domain_admin_area.png)
 
 To transfer a domain, click on the ‘Transfer’ radio button. It allows you to enter the EPP code for the domain name.
 
-image
+![TransferDomainAdminArea](https://www.hexonet.net/files/blesta/registrar/transfer_domain_admin_area.png)
 
-image
+![AdminAreaAddDomain](https://www.hexonet.net/files/blesta/registrar/add_domain_admin_area_01.png)
 
 ## Manage Domain Names
 
@@ -138,13 +139,13 @@ image
 
 Domain information at HEXONET includes status and expiry date of a domain at HEXONET. You can find it under ‘Basic Options’ page of a domain name.
 
-image
+![ManageDomain](https://www.hexonet.net/files/blesta/registrar/manage_domain.png)
 
 **Renew  a Domain**
 
 To manually renew a domain from Blesta, select time period from the drop down list and click on ‘Save’ in the ‘Basic Options’ page of a domain name.
 
-image
+![RenewDomain](https://www.hexonet.net/files/blesta/registrar/renew_domain.png)
 
 **The contact information of a domain**
 
@@ -152,7 +153,7 @@ image
 
 The contact information of a registered domain name can be found in the ‘Whois’ tab. The ISPAPI registrar module allows you to modify the contact information and save the changes. These changes automatically sync to the HEXONET system.
 
-image
+![ContactInformation](https://www.hexonet.net/files/blesta/registrar/domain_name_contact_information.png)
 
 
 **Name Servers of a domain**
@@ -161,7 +162,7 @@ image
 
 Name servers of a registered domain name can be found in the ‘Name Servers’ tab. The ISPAPI registrar module allows you to modify this information and save the changes. These changes automatically sync to the HEXONET system.
 
-image
+![Nameservers](https://www.hexonet.net/files/blesta/registrar/domain_name_nameservers.png)
 
 **Settings of a domain**
 
@@ -169,7 +170,7 @@ Settings of a domain include – Registrar Lock, EPP code, Whois Privacy setting
 Whois privacy setting will only be displayed if the TLD supports that setting. These settings of a registered domain can be found in the ‘Settings’ tab.
 The ISPAPI registrar module allows you to modify this information and save the changes. These changes automatically sync to the HEXONET system.
 
-image
+![Settings](https://www.hexonet.net/files/blesta/registrar/domain_name_settings.png)
 
 ## Additional domain fields
 

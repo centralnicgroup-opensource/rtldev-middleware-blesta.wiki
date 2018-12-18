@@ -167,7 +167,9 @@ Name servers of a registered domain name can be found in the ‘Name Servers’ 
 **Settings of a domain**
 
 Settings of a domain include – Registrar Lock, EPP code, Whois Privacy settings.
+
 Whois privacy setting will only be displayed if the TLD supports that setting. These settings of a registered domain can be found in the ‘Settings’ tab.
+
 The ISPAPI registrar module allows you to modify this information and save the changes. These changes automatically sync to the HEXONET system.
 
 ![Settings](https://www.hexonet.net/files/blesta/registrar/domain_name_settings.png)
@@ -180,8 +182,6 @@ Additional fields are already included in the module. When you enter a domain to
 ## Support
 
 If you cannot find what you need here, please visit our online wiki or contact our support and we will be happy to assist you.
-- Wiki: wiki.hexonet.net
-- Technical Support: https://hexonet.support or help@hexonet.support
-
-
+- **Wiki:** wiki.hexonet.net
+- **Technical Support:** https://hexonet.support or help@hexonet.support
 

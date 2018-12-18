@@ -8,8 +8,7 @@ E.g.
 
 ## Set up a Cron Job
 In order to automate tasks within Blesta, a cron job must be created.
-More information on how to set up the cron job, can be found here (section 4):
-https://docs.blesta.com/display/user/Installing+Blesta
+More information on how to set up the cron job, can be found here [(section 4)](https://docs.blesta.com/display/user/Installing+Blesta)
 
 ## Configuration
 ### Reseller Credentials

@@ -15,9 +15,9 @@ More information on how to set up the cron job, can be found here [(section 4)](
 In the Blesta Admin area, go to
 `Settings > Modules > Available`
 
-Install the new registrar ”ISPAPI vx.y.z”, and enter your HEXONET credentials. You can create your account here: https://www.hexonet.net/sign-up
+Install the new registrar ”ISPAPI vx.y.z”, and enter your HEXONET credentials. You can create your account [here](https://www.hexonet.net/sign-up)
 
-If you want to use the “TestMode”, you have to create your OT&E account here: https://www.hexonet.net/signup-ote
+If you want to use the “TestMode”, you have to create your OT&E account [here](https://www.hexonet.net/signup-ote)
 
 To enter your credentials, go to
 

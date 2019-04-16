@@ -4,6 +4,7 @@
 * [Development Guide](https://github.com/hexonet/blesta-ispapi-registrar/wiki/Development-Guide)
 * [Usage Guide](https://github.com/hexonet/blesta-ispapi-registrar/wiki/Usage-Guide)
 * [Release Notes](https://github.com/hexonet/blesta-ispapi-registrar/wiki/Release-Notes)
+* [FAQs](https://github.com/hexonet/blesta-ispapi-registrar/wiki/FAQs)
 
 ### Contact Us
 * [Slack](https://hexonet-sdk.slack.com/messages/CERQ7PJR0)

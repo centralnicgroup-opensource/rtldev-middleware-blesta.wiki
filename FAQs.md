@@ -22,3 +22,7 @@ Now, you will be able to see the domain name under the 'Active' list.
 
 Blesta provides a plugin called 'Import Manager'. Using this one can import domains from WHMCS to Blesta.
 More information about this plugin can be found here: https://docs.blesta.com/display/user/Import+Manager
+
+**5. How/Where can I find about the Blesta details such as version number?**
+
+Navigate to Settings > System > Upgrade Options > click on 'About Blesta' => You will find here verison number and other information.

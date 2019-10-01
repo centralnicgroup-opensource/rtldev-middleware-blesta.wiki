@@ -30,8 +30,10 @@ Navigate to Settings > System > Upgrade Options > click on 'About Blesta' => You
 **6. I am unable to change owner contact data for my domain. How can I fix this issue?**
 
 I have transferred this domain to HEXONET recently. When I try to modify the owner contact, I receive the following error message:
-`[OWNERCONTACT (Missing required attribute; extended parameters for registrant (organization) required)]` 
+`[OWNERCONTACT (Missing required attribute; extended parameters for the registrant (organization) required)]` 
 
-Answer: The issue is due to IRTP effect on the domain name. The support for IRTP is not provided by Blesta. Therefore we cannot support through our registrar module as well. But we provide way for customers to trigger validation process. Please read [here](https://github.com/hexonet/blesta-ispapi-registrar/wiki/Usage-Guide#domain-contact-verification--irtp)
+Answer: The issue is due to IRTP (Inter-Registrar Transfer Policy) effect on the domain's ownership change. All gTLDs including nTLDs are effected by IRTP. At the moment Blest does not support IRTP handling. Therefore we cannot support through our registrar module as well. But we provide a way for customers to trigger the validation process. Please read [here](https://github.com/hexonet/blesta-ispapi-registrar/wiki/Usage-Guide#domain-contact-verification--irtp)
+
+Also, notice that the IRTP is effected on special TLDs like .FR, .RE ..
 
 

@@ -26,3 +26,12 @@ More information about this plugin can be found here: https://docs.blesta.com/di
 **5. How/Where can I find about the Blesta details such as version number?**
 
 Navigate to Settings > System > Upgrade Options > click on 'About Blesta' => You will find here verison number and other information.
+
+**6. I am unable to change owner contact data for my domain. How can I fix this issue?**
+
+I have transferred this domain to HEXONET recently. When I try to modify the owner contact, I receive the following error message:
+`[OWNERCONTACT (Missing required attribute; extended parameters for registrant (organization) required)]` 
+
+Answer: The issue is due to IRTP effect on the domain name. The support for IRTP is not provided by Blesta. Therefore we cannot support through our registrar module as well. But we provide way for customers to trigger validation process. Please read [here](https://github.com/hexonet/blesta-ispapi-registrar/wiki/Usage-Guide#domain-contact-verification--irtp)
+
+

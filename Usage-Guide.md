@@ -39,10 +39,15 @@ Have read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
 
 At the moment this feature is not supported by Blesta. In order to make it possible for our customers to trigger the validation process, we provide the following:
 
-"You have to obtain verifiable DA status to act on behalf of the new registrant of a domain name. To do that please navigate on the control panel: Reseller Settings > Domain Settings. Under the "gTLD Inter-Registrar Transfer Policy" section first read the terms, implement the legal changes, and finally verify your Designated Agent status and your wish to alter the ModifyDomain command for IRTP compliance.
-Whenever your customer evokes a material change of registrant, the Reseller must submit the change as the DA for the new registrant.
-The prior (old) registrant will always be sent an authorization email, and they will have fourteen (14) days to confirm the change.
-The opt-out of the sixty (60) transfer lock is enabled for module Resellers by default. However, if a Reseller wishes to opt-IN (disable the automatic opt-out) to the registrar transfer lock so that they can immediately process Change of Registrant requests with added security (for Change of Registrant when email addresses are not working), resellers can simply enable the checkbox stating "Disable the automatic opt-out. Registrant changes are processed in realtime, but domains will also get transfer-locked for 60 days. Dependant on fallback being enabled."
+"You have to obtain verifiable DA status to act on behalf of the new registrant of a domain name. To do that
+
+* navigate on the control panel: `Reseller Settings > Domain Settings`. Under the "gTLD Inter-Registrar Transfer Policy" section first read the terms, implement the legal changes, and finally verify your Designated Agent status and your wish to alter the ModifyDomain command for IRTP compliance.
+
+* Whenever your customer evokes a material change of registrant, the Reseller must submit the change as the DA for the new registrant.
+
+* The prior (old) registrant will always be sent an authorization email, and they will have fourteen (14) days to confirm the change.
+
+* The opt-out of the sixty (60) transfer lock is enabled for module Resellers by default. However, if a Reseller wishes to opt-IN (disable the automatic opt-out) to the registrar transfer lock so that they can immediately process Change of Registrant requests with added security (for Change of Registrant when email addresses are not working), resellers can simply enable the checkbox stating "Disable the automatic opt-out. Registrant changes are processed in realtime, but domains will also get transfer-locked for 60 days. Dependant on fallback being enabled."
 
 
 ## How to sell domains using Blesta and HEXONET

@@ -33,7 +33,7 @@ You can add multiple accounts there. Check ‘Sandbox’ if it represents your O
 
 ## Domain Contact Verification / IRTP
 
-Inter-Registrar Transfer Policy (IRTP). It governs the domain name transfers between ICANN registrars. The IRTP includes changes to domain ownership. Small changes to domain name’s registrar first name, last name, organization and email address may trigger the validation process.
+Inter-Registrar Transfer Policy (IRTP). It governs the domain name transfers between ICANN registrars. The IRTP includes changes to domain ownership. Small changes to a domain name’s registrar first name, last name, organization, and email address trigger the validation process.
 
 Have a read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
 

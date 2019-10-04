@@ -35,7 +35,7 @@ You can add multiple accounts there. Check ‘Sandbox’ if it represents your O
 
 Inter-Registrar Transfer Policy (IRTP). It governs the domain name transfers between ICANN registrars. The IRTP includes changes to domain ownership. Small changes to domain name’s registrar first name, last name, organization and email address may trigger the validation process.
 
-Have read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
+Have a read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
 
 At the moment this feature is not supported by Blesta. In order to make it possible for our customers to trigger the validation process, we provide the following:
 

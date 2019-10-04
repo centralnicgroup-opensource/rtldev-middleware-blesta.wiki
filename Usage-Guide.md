@@ -37,9 +37,9 @@ Inter-Registrar Transfer Policy (IRTP). It governs the domain name transfers bet
 
 Have a read more about IRTP [here](https://wiki.hexonet.net/wiki/IRTP)
 
-At the moment this feature is not supported by Blesta. In order to make it possible for our customers to trigger the validation process, we provide the following:
+At the moment this feature is not supported by Blesta. In order to make it possible for our customers to trigger the validation process, we provide the following procedure:
 
-"You have to obtain verifiable DA status to act on behalf of the new registrant of a domain name. To do that
+"You have to obtain verifiable DA status to act on behalf of the new registrant of a domain name. To do that:
 
 * navigate on the control panel: `Reseller Settings > Domain Settings`. Under the "gTLD Inter-Registrar Transfer Policy" section first read the terms, implement the legal changes, and finally verify your Designated Agent status and your wish to alter the ModifyDomain command for IRTP compliance.
 

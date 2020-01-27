@@ -37,3 +37,28 @@ Answer: The issue is due to IRTP (Inter-Registrar Transfer Policy) effect on the
 Also, notice that the IRTP is effected on special TLDs like .FR, .RE ..
 
 
+**7. I am unable to change owner contact data for my .net domain after the transfer is successful. How can I fix this issue?**
+(27th Jan 2020)
+
+In case a domain arrived without proper registrant information after a transfer the command can vary, depending on the information available for the domain.
+eg: In your case, the system does not accept the trade command.
+
+The issue you have is known for .com/.net/.cc/.tv domain names with active WHOIS privacy service (-> GDPR!).
+
+When transferring domains to HEXONET, our backend system cannot fetch contact data out of whois data as there, no data is provided by the registry. In addition, the registry doesn't provide any other possibility to lookup contact data. Because of this, transferred domains have no/invalid contact data assigned. This requires a contact data update before you can continue with any other update in Blesta like nameserver update or DNS changes.
+
+To cover this, we need to modify/update our ISPAPI registrar module. So that our module will be able to auto-update such problematic domain contact data using client data. Unfortunately, we do not have an ETA on it.
+
+Until then, you can update the contact data via the control panel:
+try the following command:
+
+     command=modifydomain
+     domain=test.net
+     OWNERCONTACT0=<your contact handle>
+     ADMINCONTACT0=<your contact handle>
+     TECHCONTACT0=<your contact handle>
+     BILLINGCONTACT0=<your contact handle>
+
+The command can be inserted here: "Dashboard -> "API Access"
+
+In case admin, tech or billing contact are not the same, please create a new contact handle for these contacts first and update the handle number in the command.

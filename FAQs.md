@@ -1,14 +1,14 @@
-**1. How can I add more TLDs than listed in the Blesta ISPAPI registrar module?**
+### **1. How can I add more TLDs than listed in the Blesta ISPAPI registrar module?**
 
 You can add more TLDs to the module. Please add in this file: <module>/config/ispapi.php
 These are the TLDs supported by HEXONET: https://www.hexonet.net/resellers/domains
 You can choose from this list.
 
-**2. I tried to register a domain name with my existing/in use nameserver. But the registrar module throws an error: Object does not exist. What is the reason for this issue?**
+### **2. I tried to register a domain name with my existing/in use nameserver. But the registrar module throws an error: Object does not exist. What is the reason for this issue?**
 
 It might be that you are trying to register a domain in the OTE system and the nameserver does not exist in the ote system. Add the nameserver in the OTE system and try again to register.
 
-**3. How can I import domains from HEXONET to Blesta and manage them via Blesta?**
+### **3. How can I import domains from HEXONET to Blesta and manage them via Blesta?**
 
 Unfortunately, at the moment there is no automated way of importing domains from HEXONET to Blesta.
 
@@ -18,16 +18,16 @@ On the Blesta admin area > navigate to Clients > select your client > click on '
 
 Now, you will be able to see the domain name under the 'Active' list.
 
-**4. How can I import domains from WHMCS to Blesta and manage them via Blesta?**
+### **4. How can I import domains from WHMCS to Blesta and manage them via Blesta?**
 
 Blesta provides a plugin called 'Import Manager'. Using this one can import domains from WHMCS to Blesta.
 More information about this plugin can be found here: https://docs.blesta.com/display/user/Import+Manager
 
-**5. How/Where can I find about the Blesta details such as version number?**
+### **5. How/Where can I find about the Blesta details such as version number?**
 
 Navigate to Settings > System > Upgrade Options > click on 'About Blesta' => You will find here verison number and other information.
 
-**6. I am unable to change owner contact data for my domain. How can I fix this issue?**
+### **6. I am unable to change owner contact data for my domain. How can I fix this issue?**
 
 I have transferred this domain to HEXONET recently. When I try to modify the owner contact, I receive the following error message:
 `[OWNERCONTACT (Missing required attribute; extended parameters for the registrant (organization) required)]` 
@@ -37,7 +37,7 @@ Answer: The issue is due to IRTP (Inter-Registrar Transfer Policy) effect on the
 Also, notice that the IRTP is effected on special TLDs like .FR, .RE ..
 
 
-**7. I am unable to change owner contact data for my .net domain after the transfer is successful. How can I fix this issue?**
+### **7. I am unable to change owner contact data for my .net domain after the transfer is successful. How can I fix this issue?**
 (27th Jan 2020)
 
 In case a domain arrived without proper registrant information after a transfer the command can vary, depending on the information available for the domain.

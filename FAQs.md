@@ -4,9 +4,9 @@ You can add more TLDs to the module. Please add in this file: <module>/config/is
 These are the TLDs supported by HEXONET: https://www.hexonet.net/resellers/domains
 You can choose from this list.
 
-**2. I tried to register a domain name with my existing/in use namserver. But registrar module throws an error: Object does not exist. What is the reason for this issue?**
+**2. I tried to register a domain name with my existing/in use nameserver. But the registrar module throws an error: Object does not exist. What is the reason for this issue?**
 
-It might be that you are trying to register a domain in the OTE system and the nameserver does not exists in the ote system. Add the nameserver in the OTE system and try again to register.
+It might be that you are trying to register a domain in the OTE system and the nameserver does not exist in the ote system. Add the nameserver in the OTE system and try again to register.
 
 **3. How can I import domains from HEXONET to Blesta and manage them via Blesta?**
 
@@ -45,7 +45,7 @@ eg: In your case, the system does not accept the trade command.
 
 The issue you have is known for .com/.net/.cc/.tv domain names with active WHOIS privacy service (-> GDPR!).
 
-When transferring domains to HEXONET, our backend system cannot fetch contact data out of whois data as there, no data is provided by the registry. In addition, the registry doesn't provide any other possibility to lookup contact data. Because of this, transferred domains have no/invalid contact data assigned. This requires a contact data update before you can continue with any other update in Blesta like nameserver update or DNS changes.
+When transferring domains to HEXONET, our backend system cannot fetch contact data out of whois data as there, no data is provided by the registry. In addition, the registry doesn't provide any other possibility to look up contact data. Because of this, transferred domains have no/invalid contact data assigned. This requires a contact data update before you can continue with any other update in Blesta like nameserver update or DNS changes.
 
 To cover this, we need to modify/update our ISPAPI registrar module. So that our module will be able to auto-update such problematic domain contact data using client data. Unfortunately, we do not have an ETA on it.
 
@@ -61,4 +61,4 @@ try the following command:
 
 The command can be inserted here: "Dashboard -> "API Access"
 
-In case admin, tech or billing contact are not the same, please create a new contact handle for these contacts first and update the handle number in the command.
+In case of admin, tech or billing contact are not the same, please create a new contact handle for these contacts first and update the handle number in the command.

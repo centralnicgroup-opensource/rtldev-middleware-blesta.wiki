@@ -1,5 +1,5 @@
 ## Installation
-Copy all files from the install/ subdirectory to your Blesta directory, while keeping the folder structure intact. 
+Copy all files from our archive to your Blesta directory, while keeping the folder structure intact. 
 
 E.g.
 
